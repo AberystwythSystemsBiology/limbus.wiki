@@ -1,1 +1,1 @@
-Welcome to the LImBuS wiki!
+This wiki contains additional information for the LImBuS project.
